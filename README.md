@@ -72,3 +72,9 @@ vncmd doctor                # 检查配置
 
 vncmd 提供不依赖 Python 环境的二进制程序，打包了所有依赖，能够直接运行。  
 你可以在 [GitHub Releases](https://github.com/Vanadiry/vncmd/releases) 下载，使用方式与 pip/uv 安装的无差别。
+
+## 许可
+
+本仓库内容使用 [GNU Affero General Public License v3.0](LICENSE) 许可（AGPL-3.0-only），为 vncmd 提交的贡献内容默认以相同协议发布。  
+
+Copyright (C) 2026 Vanadiry
